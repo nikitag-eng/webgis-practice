@@ -31,3 +31,8 @@ A commit is a saved snapshot of my project with a short message. My first commit
 - visibility is "public". It's text, because it's in double quotes.
 - watchers is a number, because it has no quotes.
 - organization.login is "maplibre". It's nested, because it's inside the organization object.
+
+## A real request I looked at
+I opened the Bengaluru page on Wikipedia and looked at the first request in the Network tab. URL: https://en.wikipedia.org/wiki/Bengaluru, method: GET, status: 200 OK. It asked Wikipedia's server for the HTML page of the Bengaluru article.
+
+![Network request](../Screenshot/network-request.png)
